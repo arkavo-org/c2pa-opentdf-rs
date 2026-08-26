@@ -407,7 +407,7 @@ fn test_server_sign() {
         "hash_algorithm": "SHA-256",
     });
 
-    let response: serde_json::Value = ureq::post("https://100.arkavo.net/c2pa/v1/sign")
+    let response: serde_json::Value = ureq::post("https://platform.arkavo.net/c2pa/v1/sign")
         .header("Content-Type", "application/json")
         .send_json(&body)
         .expect("POST /c2pa/v1/sign")
@@ -442,7 +442,7 @@ fn test_server_sign_validate_roundtrip() {
         "hash_algorithm": "SHA-256",
     });
 
-    let sign_response: serde_json::Value = ureq::post("https://100.arkavo.net/c2pa/v1/sign")
+    let sign_response: serde_json::Value = ureq::post("https://platform.arkavo.net/c2pa/v1/sign")
         .header("Content-Type", "application/json")
         .send_json(&sign_body)
         .expect("POST /c2pa/v1/sign")
@@ -462,7 +462,7 @@ fn test_server_sign_validate_roundtrip() {
     });
 
     let validate_response: serde_json::Value =
-        ureq::post("https://100.arkavo.net/c2pa/v1/validate")
+        ureq::post("https://platform.arkavo.net/c2pa/v1/validate")
             .header("Content-Type", "application/json")
             .send_json(&validate_body)
             .expect("POST /c2pa/v1/validate")
@@ -484,7 +484,7 @@ fn test_server_invalid_hash() {
         "hash_algorithm": "SHA-256",
     });
 
-    let result = ureq::post("https://100.arkavo.net/c2pa/v1/sign")
+    let result = ureq::post("https://platform.arkavo.net/c2pa/v1/sign")
         .header("Content-Type", "application/json")
         .send_json(&body);
 
