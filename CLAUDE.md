@@ -12,7 +12,7 @@ Rust library integrating **C2PA** (content provenance) with **OpenTDF** (attribu
 cargo build                        # Build (also regenerates C header)
 cargo test                         # Run all 12 offline tests + 3 unit tests
 cargo test <test_name>             # Run a specific test
-cargo test -- --ignored            # Run server-dependent tests (require https://100.arkavo.net)
+cargo test -- --ignored            # Run server-dependent tests (require https://platform.arkavo.net)
 cargo test -- --nocapture          # Tests with stdout
 cargo clippy -- -D warnings        # Lint
 cargo fmt --check                  # Check formatting (CI enforces this)
