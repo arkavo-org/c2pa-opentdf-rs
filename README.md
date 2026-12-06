@@ -1,5 +1,12 @@
 # c2pa-opentdf-rs
 
+> [!WARNING]
+> **Archived:** This repository is no longer maintained and has been archived.
+>
+> Both halves of this library have been superseded across the Arkavo stack:
+> - **C2PA signing & verification:** [ArkavoKit](https://github.com/arkavo-org/ArkavoKit) (`ArkavoC2PA` — `C2PAServerSigner` and `C2PAVerifier`) backed by [arkavo-rs](https://github.com/arkavo-org/arkavo-rs) using upstream `c2pa-rs` directly.
+> - **OpenTDF encryption:** [OpenTDFKit](https://github.com/arkavo-org/OpenTDFKit) (Swift) and [opentdf-rs](https://github.com/arkavo-org/opentdf-rs) (Rust).
+
 C2PA + OpenTDF integration library in Rust - combining content authenticity with trusted data encryption.
 
 ## Overview
